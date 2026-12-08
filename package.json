@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc -b && vite build && node obfuscate.cjs",
+    "build": "tsc -b && vite build",
     "build:secure": "npm run build && node obfuscate.cjs",
     "lint": "eslint .",
     "preview": "vite preview"
